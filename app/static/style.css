@@ -1,0 +1,29 @@
+/* Basic dark theme styling */
+body {
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  width: 600px;
+  margin: 50px auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #020617;
+  margin-bottom: 10px;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 15px;
+}
